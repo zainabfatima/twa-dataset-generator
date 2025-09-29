@@ -1,0 +1,445 @@
+{
+  "dataset_overview": {
+    "total_subjects": 1000,
+    "total_observations": 12000,
+    "months_of_data": 12,
+    "variables": 66
+  },
+  "validations": {
+    "demographics": {
+      "category": "demographic_distributions",
+      "validations": {
+        "age_18_24": {
+          "expected": 0.11,
+          "actual": 0.14,
+          "difference": 0.030000000000000013,
+          "percent_error": 27.27272727272728,
+          "status": "poor"
+        },
+        "age_25_34": {
+          "expected": 0.14,
+          "actual": 0.165,
+          "difference": 0.024999999999999994,
+          "percent_error": 17.85714285714285,
+          "status": "poor"
+        },
+        "age_35_44": {
+          "expected": 0.13,
+          "actual": 0.151,
+          "difference": 0.02099999999999999,
+          "percent_error": 16.153846153846146,
+          "status": "poor"
+        },
+        "age_45_54": {
+          "expected": 0.12,
+          "actual": 0.157,
+          "difference": 0.037000000000000005,
+          "percent_error": 30.83333333333334,
+          "status": "poor"
+        },
+        "age_55_64": {
+          "expected": 0.13,
+          "actual": 0.152,
+          "difference": 0.021999999999999992,
+          "percent_error": 16.923076923076916,
+          "status": "poor"
+        },
+        "age_65_74": {
+          "expected": 0.11,
+          "actual": 0.132,
+          "difference": 0.022000000000000006,
+          "percent_error": 20.000000000000004,
+          "status": "poor"
+        },
+        "education_bachelor_plus": {
+          "expected": 0.33,
+          "actual": 0.33,
+          "difference": 0.0,
+          "percent_error": 0.0,
+          "status": "excellent"
+        },
+        "income_over_75k": {
+          "expected": 0.37,
+          "actual": 0.266,
+          "difference": -0.10399999999999998,
+          "percent_error": 28.108108108108105,
+          "status": "poor"
+        }
+      }
+    },
+    "behaviors": {
+      "category": "health_behavior_prevalence",
+      "validations": {
+        "meets_exercise_guidelines": {
+          "expected": 0.28,
+          "actual": 0.711,
+          "difference": 0.43099999999999994,
+          "percent_error": 153.9285714285714,
+          "status": "poor"
+        },
+        "high_diet_quality": {
+          "expected": 0.22,
+          "actual": 0.251,
+          "difference": 0.031,
+          "percent_error": 14.09090909090909,
+          "status": "poor"
+        },
+        "regular_meditation": {
+          "expected": 0.15,
+          "actual": 0.49,
+          "difference": 0.33999999999999997,
+          "percent_error": 226.66666666666666,
+          "status": "poor"
+        },
+        "adequate_sleep": {
+          "expected": 0.35,
+          "actual": 0.296,
+          "difference": -0.05399999999999999,
+          "percent_error": 15.428571428571427,
+          "status": "poor"
+        },
+        "strong_social_support": {
+          "expected": 0.35,
+          "actual": 0.373,
+          "difference": 0.02300000000000002,
+          "percent_error": 6.571428571428578,
+          "status": "acceptable"
+        },
+        "high_life_purpose": {
+          "expected": 0.4,
+          "actual": 0.14,
+          "difference": -0.26,
+          "percent_error": 65.0,
+          "status": "poor"
+        },
+        "current_smoking": {
+          "expected": 0.14,
+          "actual": 0.172,
+          "difference": 0.03199999999999997,
+          "percent_error": 22.857142857142836,
+          "status": "poor"
+        },
+        "heavy_drinking": {
+          "expected": 0.12,
+          "actual": 0.247,
+          "difference": 0.127,
+          "percent_error": 105.83333333333333,
+          "status": "poor"
+        }
+      }
+    },
+    "outcomes": {
+      "category": "health_outcome_ranges",
+      "validations": {
+        "biological_age_acceleration": {
+          "mean": {
+            "expected": 0.0,
+            "actual": -0.5813937456494799,
+            "difference": -0.5813937456494799,
+            "percent_error": Infinity,
+            "status": "poor"
+          },
+          "std": {
+            "expected": 3.5,
+            "actual": 3.8691396913647385,
+            "status": "excellent"
+          },
+          "range": {
+            "expected": [
+              -10,
+              15
+            ],
+            "actual": [
+              -10.738387856779427,
+              11.485012901071395
+            ],
+            "status": "acceptable"
+          }
+        },
+        "mortality_risk_score": {
+          "mean": {
+            "expected": 0.015,
+            "actual": 0.018296839784898804,
+            "difference": 0.003296839784898805,
+            "percent_error": 21.978931899325367,
+            "status": "poor"
+          },
+          "std": {
+            "expected": 0.025,
+            "actual": 0.030507341368850183,
+            "status": "good"
+          },
+          "range": {
+            "expected": [
+              0.001,
+              0.2
+            ],
+            "actual": [
+              0.001,
+              0.2
+            ],
+            "status": "excellent"
+          }
+        },
+        "crp_mg_l": {
+          "mean": {
+            "expected": 1.5,
+            "actual": 1.7918987840397627,
+            "difference": 0.29189878403976266,
+            "percent_error": 19.459918935984177,
+            "status": "poor"
+          },
+          "std": {
+            "expected": 1.2,
+            "actual": 1.5729805346241528,
+            "status": "acceptable"
+          },
+          "range": {
+            "expected": [
+              0.1,
+              10
+            ],
+            "actual": [
+              0.1065800881956426,
+              10.0
+            ],
+            "status": "excellent"
+          }
+        },
+        "il6_pg_ml": {
+          "mean": {
+            "expected": 2.8,
+            "actual": 2.517836793342637,
+            "difference": -0.28216320665736294,
+            "percent_error": 10.077257380620106,
+            "status": "poor"
+          },
+          "std": {
+            "expected": 1.8,
+            "actual": 1.4434868012083923,
+            "status": "good"
+          },
+          "range": {
+            "expected": [
+              0.5,
+              15
+            ],
+            "actual": [
+              0.5487840502882855,
+              9.909113082705575
+            ],
+            "status": "excellent"
+          }
+        },
+        "grip_strength_kg": {
+          "mean": {
+            "expected": 35,
+            "actual": 39.66009904507774,
+            "difference": 4.660099045077743,
+            "percent_error": 13.314568700222123,
+            "status": "poor"
+          },
+          "std": {
+            "expected": 12,
+            "actual": 13.854452524982667,
+            "status": "good"
+          },
+          "range": {
+            "expected": [
+              10,
+              70
+            ],
+            "actual": [
+              10.0,
+              70.0
+            ],
+            "status": "excellent"
+          }
+        },
+        "life_satisfaction_score": {
+          "mean": {
+            "expected": 6.5,
+            "actual": 7.464580388971144,
+            "difference": 0.964580388971144,
+            "percent_error": 14.839698291863753,
+            "status": "poor"
+          },
+          "std": {
+            "expected": 1.8,
+            "actual": 1.00286627134573,
+            "status": "acceptable"
+          },
+          "range": {
+            "expected": [
+              1,
+              10
+            ],
+            "actual": [
+              4.178297773926573,
+              10.0
+            ],
+            "status": "excellent"
+          }
+        }
+      }
+    },
+    "correlations": {
+      "category": "correlations",
+      "validations": {
+        "education_income": {
+          "expected": 0.42,
+          "actual": 0.41722578485436135,
+          "difference": -0.0027742151456386366,
+          "acceptable_range": [
+            0.35,
+            0.5
+          ],
+          "within_range": true,
+          "status": "excellent",
+          "sample_size": 1000
+        },
+        "exercise_sleep": {
+          "expected": 0.32,
+          "actual": -0.06354529291431017,
+          "difference": -0.38354529291431017,
+          "acceptable_range": [
+            0.25,
+            0.4
+          ],
+          "within_range": false,
+          "status": "poor",
+          "sample_size": 1000
+        },
+        "diet_meditation": {
+          "expected": 0.28,
+          "actual": 0.37386032962698373,
+          "difference": 0.09386032962698371,
+          "acceptable_range": [
+            0.2,
+            0.35
+          ],
+          "within_range": false,
+          "status": "poor",
+          "sample_size": 1000
+        },
+        "social_purpose": {
+          "expected": 0.31,
+          "actual": 0.039246474015452726,
+          "difference": -0.27075352598454727,
+          "acceptable_range": [
+            0.25,
+            0.38
+          ],
+          "within_range": false,
+          "status": "poor",
+          "sample_size": 1000
+        },
+        "smoking_drinking": {
+          "expected": 0.48,
+          "actual": -0.020129157810526942,
+          "difference": -0.5001291578105269,
+          "acceptable_range": [
+            0.4,
+            0.55
+          ],
+          "within_range": false,
+          "status": "poor",
+          "sample_size": 1000
+        },
+        "purpose_mortality_risk": {
+          "expected": -0.35,
+          "actual": -0.09298964400834005,
+          "difference": 0.25701035599165994,
+          "acceptable_range": [
+            -0.45,
+            -0.25
+          ],
+          "within_range": false,
+          "status": "poor",
+          "sample_size": 1000
+        },
+        "exercise_biological_age": {
+          "expected": -0.25,
+          "actual": -0.36539435473340404,
+          "difference": -0.11539435473340404,
+          "acceptable_range": [
+            -0.35,
+            -0.15
+          ],
+          "within_range": false,
+          "status": "poor",
+          "sample_size": 1000
+        },
+        "age_frailty": {
+          "expected": 0.45,
+          "actual": 0.706590887907649,
+          "difference": 0.256590887907649,
+          "acceptable_range": [
+            0.35,
+            0.55
+          ],
+          "within_range": false,
+          "status": "poor",
+          "sample_size": 1000
+        }
+      }
+    },
+    "bio_age_effects": {
+      "category": "biological_age_effects",
+      "validations": {
+        "high_exercise_effect": {
+          "expected": -1.2,
+          "actual": -3.1440712743202295,
+          "difference": -1.9440712743202295,
+          "acceptable_range": [
+            -2.0,
+            -0.5
+          ],
+          "within_range": false,
+          "n_high_exercise": 616,
+          "n_low_exercise": 163
+        },
+        "mediterranean_diet_effect": {
+          "expected": -2.3,
+          "actual": -7.653844254360127,
+          "difference": -5.353844254360127,
+          "acceptable_range": [
+            -3.0,
+            -1.5
+          ],
+          "within_range": false,
+          "n_high_diet": 142,
+          "n_low_diet": 131
+        },
+        "smoking_effect": {
+          "expected": 5.3,
+          "actual": 5.988702603719583,
+          "difference": 0.6887026037195829,
+          "acceptable_range": [
+            4.0,
+            7.0
+          ],
+          "within_range": true,
+          "n_smokers": 172,
+          "n_never_smokers": 551
+        }
+      }
+    }
+  },
+  "summary": {
+    "total_validations": 30,
+    "status_counts": {
+      "excellent": 2,
+      "good": 0,
+      "acceptable": 1,
+      "poor": 27
+    },
+    "status_percentages": {
+      "excellent": 6.666666666666667,
+      "good": 0.0,
+      "acceptable": 3.3333333333333335,
+      "poor": 90.0
+    },
+    "overall_quality": "poor"
+  }
+}
